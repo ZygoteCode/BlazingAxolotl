@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BlazingAxolotl")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9a0126777aef78f374203fb15bd898f33366c08c")]
 [assembly: System.Reflection.AssemblyProductAttribute("BlazingAxolotl")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BlazingAxolotl")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

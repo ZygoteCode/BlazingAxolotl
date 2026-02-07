@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\nmjuk\\Desktop\\BlazingAxolotl\\BlazingAxolotl\\BlazingAxolotl.csproj",
+      "projectUniqueName": "C:\\Users\\nmjuk\\Desktop\\Computer\\GitHub Repositories\\BlazingAxolotl\\BlazingAxolotl\\BlazingAxolotl.csproj",
       "projectName": "BlazingAxolotl",
-      "projectPath": "C:\\Users\\nmjuk\\Desktop\\BlazingAxolotl\\BlazingAxolotl\\BlazingAxolotl.csproj",
+      "projectPath": "C:\\Users\\nmjuk\\Desktop\\Computer\\GitHub Repositories\\BlazingAxolotl\\BlazingAxolotl\\BlazingAxolotl.csproj",
       "packagesPath": "C:\\Users\\nmjuk\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\nmjuk\\Desktop\\BlazingAxolotl\\BlazingAxolotl\\obj\\",
+      "outputPath": "C:\\Users\\nmjuk\\Desktop\\Computer\\GitHub Repositories\\BlazingAxolotl\\BlazingAxolotl\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

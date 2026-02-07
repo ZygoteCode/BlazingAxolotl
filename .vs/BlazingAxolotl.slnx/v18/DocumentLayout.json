@@ -1,14 +1,18 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\nmjuk\\Desktop\\BlazingAxolotl\\",
+  "WorkspaceRootPath": "C:\\Users\\nmjuk\\Desktop\\Computer\\GitHub Repositories\\BlazingAxolotl\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7E6A6E1F-D32B-450E-B55A-F3B919E30518}|BlazingAxolotl\\BlazingAxolotl.csproj|c:\\users\\nmjuk\\desktop\\blazingaxolotl\\blazingaxolotl\\blazingaxolotl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7E6A6E1F-D32B-450E-B55A-F3B919E30518}|BlazingAxolotl\\BlazingAxolotl.csproj|solutionrelative:blazingaxolotl\\blazingaxolotl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6628406F-0FB9-4AD8-FF23-E5B2C0B926BC}|BlazingAxolotl.Test\\BlazingAxolotl.Test.csproj|c:\\users\\nmjuk\\desktop\\computer\\github repositories\\blazingaxolotl\\blazingaxolotl.test\\axolotlsecuritytester.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6628406F-0FB9-4AD8-FF23-E5B2C0B926BC}|BlazingAxolotl.Test\\BlazingAxolotl.Test.csproj|solutionrelative:blazingaxolotl.test\\axolotlsecuritytester.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{076C8534-56EC-4B48-A4CD-9F752C878177}|BlazingAxolotl.Test\\BlazingAxolotl.Test.csproj|c:\\users\\nmjuk\\desktop\\blazingaxolotl\\blazingaxolotl.test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{076C8534-56EC-4B48-A4CD-9F752C878177}|BlazingAxolotl.Test\\BlazingAxolotl.Test.csproj|solutionrelative:blazingaxolotl.test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E6AFEEDE-DDF8-2E7E-899F-C0433FF4EB27}|BlazingAxolotl\\BlazingAxolotl.csproj|c:\\users\\nmjuk\\desktop\\computer\\github repositories\\blazingaxolotl\\blazingaxolotl\\blazingaxolotl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6AFEEDE-DDF8-2E7E-899F-C0433FF4EB27}|BlazingAxolotl\\BlazingAxolotl.csproj|solutionrelative:blazingaxolotl\\blazingaxolotl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6628406F-0FB9-4AD8-FF23-E5B2C0B926BC}|BlazingAxolotl.Test\\BlazingAxolotl.Test.csproj|c:\\users\\nmjuk\\desktop\\computer\\github repositories\\blazingaxolotl\\blazingaxolotl.test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6628406F-0FB9-4AD8-FF23-E5B2C0B926BC}|BlazingAxolotl.Test\\BlazingAxolotl.Test.csproj|solutionrelative:blazingaxolotl.test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,10 +27,23 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "AxolotlSecurityTester.cs",
+              "DocumentMoniker": "C:\\Users\\nmjuk\\Desktop\\Computer\\GitHub Repositories\\BlazingAxolotl\\BlazingAxolotl.Test\\AxolotlSecurityTester.cs",
+              "RelativeDocumentMoniker": "BlazingAxolotl.Test\\AxolotlSecurityTester.cs",
+              "ToolTip": "C:\\Users\\nmjuk\\Desktop\\Computer\\GitHub Repositories\\BlazingAxolotl\\BlazingAxolotl.Test\\AxolotlSecurityTester.cs",
+              "RelativeToolTip": "BlazingAxolotl.Test\\AxolotlSecurityTester.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T13:18:38.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "BlazingAxolotl.cs",
-              "DocumentMoniker": "C:\\Users\\nmjuk\\Desktop\\BlazingAxolotl\\BlazingAxolotl\\BlazingAxolotl.cs",
+              "DocumentMoniker": "C:\\Users\\nmjuk\\Desktop\\Computer\\GitHub Repositories\\BlazingAxolotl\\BlazingAxolotl\\BlazingAxolotl.cs",
               "RelativeDocumentMoniker": "BlazingAxolotl\\BlazingAxolotl.cs",
-              "ToolTip": "C:\\Users\\nmjuk\\Desktop\\BlazingAxolotl\\BlazingAxolotl\\BlazingAxolotl.cs",
+              "ToolTip": "C:\\Users\\nmjuk\\Desktop\\Computer\\GitHub Repositories\\BlazingAxolotl\\BlazingAxolotl\\BlazingAxolotl.cs",
               "RelativeToolTip": "BlazingAxolotl\\BlazingAxolotl.cs",
               "ViewState": "AgIAABcAAAAAAAAAAAAQwBEAAABVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -35,16 +52,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\nmjuk\\Desktop\\BlazingAxolotl\\BlazingAxolotl.Test\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\nmjuk\\Desktop\\Computer\\GitHub Repositories\\BlazingAxolotl\\BlazingAxolotl.Test\\Program.cs",
               "RelativeDocumentMoniker": "BlazingAxolotl.Test\\Program.cs",
-              "ToolTip": "C:\\Users\\nmjuk\\Desktop\\BlazingAxolotl\\BlazingAxolotl.Test\\Program.cs",
+              "ToolTip": "C:\\Users\\nmjuk\\Desktop\\Computer\\GitHub Repositories\\BlazingAxolotl\\BlazingAxolotl.Test\\Program.cs",
               "RelativeToolTip": "BlazingAxolotl.Test\\Program.cs",
               "ViewState": "AgIAABYAAAAAAAAAAAAgwCQAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-07T12:45:59.404Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-07T12:45:59.404Z"
             }
           ]
         }
