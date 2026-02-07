@@ -1,0 +1,11 @@
+C:\Users\nmjuk\Desktop\BlazingAxolotl\BlazingAxolotl\obj\x64\Release\net10.0\BlazingAxolotl.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nmjuk\Desktop\BlazingAxolotl\BlazingAxolotl\obj\x64\Release\net10.0\BlazingAxolotl.AssemblyInfoInputs.cache
+C:\Users\nmjuk\Desktop\BlazingAxolotl\BlazingAxolotl\obj\x64\Release\net10.0\BlazingAxolotl.AssemblyInfo.cs
+C:\Users\nmjuk\Desktop\BlazingAxolotl\BlazingAxolotl\obj\x64\Release\net10.0\BlazingAxolotl.csproj.CoreCompileInputs.cache
+C:\Users\nmjuk\Desktop\BlazingAxolotl\BlazingAxolotl\bin\x64\Release\net10.0\BlazingAxolotl.deps.json
+C:\Users\nmjuk\Desktop\BlazingAxolotl\BlazingAxolotl\bin\x64\Release\net10.0\BlazingAxolotl.dll
+C:\Users\nmjuk\Desktop\BlazingAxolotl\BlazingAxolotl\bin\x64\Release\net10.0\BlazingAxolotl.pdb
+C:\Users\nmjuk\Desktop\BlazingAxolotl\BlazingAxolotl\obj\x64\Release\net10.0\BlazingAxolotl.dll
+C:\Users\nmjuk\Desktop\BlazingAxolotl\BlazingAxolotl\obj\x64\Release\net10.0\refint\BlazingAxolotl.dll
+C:\Users\nmjuk\Desktop\BlazingAxolotl\BlazingAxolotl\obj\x64\Release\net10.0\BlazingAxolotl.pdb
+C:\Users\nmjuk\Desktop\BlazingAxolotl\BlazingAxolotl\obj\x64\Release\net10.0\ref\BlazingAxolotl.dll

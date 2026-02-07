@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nmjuk\\Desktop\\BlazingAxolotl\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7E6A6E1F-D32B-450E-B55A-F3B919E30518}|BlazingAxolotl\\BlazingAxolotl.csproj|c:\\users\\nmjuk\\desktop\\blazingaxolotl\\blazingaxolotl\\blazingaxolotl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E6A6E1F-D32B-450E-B55A-F3B919E30518}|BlazingAxolotl\\BlazingAxolotl.csproj|solutionrelative:blazingaxolotl\\blazingaxolotl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{076C8534-56EC-4B48-A4CD-9F752C878177}|BlazingAxolotl.Test\\BlazingAxolotl.Test.csproj|c:\\users\\nmjuk\\desktop\\blazingaxolotl\\blazingaxolotl.test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{076C8534-56EC-4B48-A4CD-9F752C878177}|BlazingAxolotl.Test\\BlazingAxolotl.Test.csproj|solutionrelative:blazingaxolotl.test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BlazingAxolotl.cs",
+              "DocumentMoniker": "C:\\Users\\nmjuk\\Desktop\\BlazingAxolotl\\BlazingAxolotl\\BlazingAxolotl.cs",
+              "RelativeDocumentMoniker": "BlazingAxolotl\\BlazingAxolotl.cs",
+              "ToolTip": "C:\\Users\\nmjuk\\Desktop\\BlazingAxolotl\\BlazingAxolotl\\BlazingAxolotl.cs",
+              "RelativeToolTip": "BlazingAxolotl\\BlazingAxolotl.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwBEAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T12:57:01.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nmjuk\\Desktop\\BlazingAxolotl\\BlazingAxolotl.Test\\Program.cs",
+              "RelativeDocumentMoniker": "BlazingAxolotl.Test\\Program.cs",
+              "ToolTip": "C:\\Users\\nmjuk\\Desktop\\BlazingAxolotl\\BlazingAxolotl.Test\\Program.cs",
+              "RelativeToolTip": "BlazingAxolotl.Test\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwCQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T12:45:59.404Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
